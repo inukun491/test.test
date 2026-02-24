@@ -1,0 +1,8 @@
+﻿{
+  "/api/news": "/news",
+  "/api/news/:id": "/news/:id",
+  "/api/comments": "/comments",
+  "/api/comments/:id": "/comments/:id",
+  "/api/auth/login": "/auth/login",
+  "/api/users/me": "/users/1"
+}
